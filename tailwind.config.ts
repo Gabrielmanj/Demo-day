@@ -6,6 +6,7 @@ const config: Config = {
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/**/*.{js,jsx,ts,tsx,html}",
   ],
   theme: {
     screens: {
@@ -21,6 +22,9 @@ const config: Config = {
           lg: "80px",
         },
       },
+      backgroundImage: {
+        'livrae-gradient': 'linear-gradient(-16deg, #E6641E 0%, #E6641E 100%, #FF8E51 100%, #FF8E51 100%)',
+      },  
     },
   },
   plugins: [],
