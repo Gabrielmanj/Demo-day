@@ -1,6 +1,6 @@
 "use client";
 import ArrowIcon from '@/assets/arrow-right.svg';
-import liviaImage from '@/assets/livia-Photoroom.png';
+import liviaImage from '@/assets/Mascote Livia.png';
 import caixaSuperior from '@/assets/creation_2038140042-removebg-preview.png';
 import caixaInferior from '@/assets/creation_2038146096-removebg-preview.png';
 import Image from 'next/image';

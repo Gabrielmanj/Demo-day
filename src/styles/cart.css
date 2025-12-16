@@ -1,0 +1,234 @@
+/* ========================================
+   RESET E CONFIGURAÇÕES GLOBAIS
+======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-orange: #e6641e;
+  --dark-orange: #d35528;
+  --light-bg: #f5f5f5;
+  --card-bg: #efefef;
+  --white: #ffffff;
+  --text-dark: #333333;
+  --text-gray: #666666;
+  --border-gray: #cccccc;
+  --footer-dark: #555555;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* ========================================
+   ETAPAS
+======================================== */
+.etapas-container {
+  max-width: 700px;
+  margin: 2.5rem auto 2rem;
+  padding: 0 2rem;
+}
+
+.etapas {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.etapa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 3px solid var(--border-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: var(--text-gray);
+}
+
+.etapa.completed .circle,
+.etapa.active .circle {
+  background: var(--primary-orange);
+  border-color: var(--primary-orange);
+  color: var(--white);
+}
+
+.label {
+  font-size: 0.8rem;
+  color: var(--text-gray);
+  text-align: center;
+}
+
+.etapa.completed .label,
+.etapa.active .label {
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* ========================================
+   CARRINHO
+======================================== */
+.wrapper-carrinho {
+  max-width: 1100px;
+  margin: 0 auto 3rem;
+  padding: 0 2rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.container-carrinho {
+  flex: 2;
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.header-carrinho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-carrinho h2 {
+  font-size: 1.2rem;
+}
+
+.container-select {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.container-pedidos {
+  margin-top: 1.5rem;
+}
+
+.barra-lateral {
+  margin: 1rem 0;
+  border: none;
+  border-top: 1px solid var(--border-gray);
+}
+
+/* ========================================
+   RESUMO DO PEDIDO
+======================================== */
+.container-resumo-pedido {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.container-info-geral,
+.container-resumo {
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.container-info-geral h2,
+.container-resumo h2 {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.plano,
+.limite-livro {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.icon-ponto {
+  color: var(--primary-orange);
+}
+
+.container-cupon {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.input-cep {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid var(--border-gray);
+  border-radius: 4px;
+}
+
+.btn-cupon {
+  background: var(--primary-orange);
+  color: var(--white);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ========================================
+   TOTAL E AÇÕES
+======================================== */
+.linha-total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.btn-action {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.btn-continuar {
+  background: var(--primary-orange);
+  color: var(--white);
+  border: none;
+  padding: 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-mais {
+  background: transparent;
+  border: 1px solid var(--primary-orange);
+  color: var(--primary-orange);
+  padding: 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ========================================
+   RESPONSIVO
+======================================== */
+@media (max-width: 768px) {
+  .wrapper-carrinho {
+    flex-direction: column;
+  }
+
+  .etapas-container,
+  .wrapper-carrinho {
+    padding: 0 1rem;
+  }
+}

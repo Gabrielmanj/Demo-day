@@ -1,0 +1,143 @@
+@import "./catalogo.css";
+/* ===============================
+   Catálogo
+================================ */
+
+.main-catalogo {
+    padding: 20px;
+    display: grid;
+    place-items: center;
+}
+
+/* Container dos cards */
+.cards-livros {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ===============================
+   Card Livro
+================================ */
+
+.card-livro {
+    width: 245px;
+    padding: 25px 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-livro:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagem */
+.container-img-livro {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.img-livro {
+    width: 115px;
+    height: auto;
+    display: block;
+}
+
+/* Conteúdo */
+.content-livro {
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.categoria-livro {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: gray;
+}
+
+.title-livro {
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* ===============================
+   Preços
+================================ */
+
+.precos-livro {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.preco-aluguel,
+.preco-compra {
+    border: 1px solid rgb(158, 143, 255);
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.tipo-preco {
+    font-size: 0.75rem;
+    color: gray;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.preco-aluguel-livro {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.preco-compra-livro {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ===============================
+   Botão
+================================ */
+
+.btn-detalhes {
+    width: 100%;
+    padding: 13px 0;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: white;
+    background-color: rgb(255, 95, 59);
+    cursor: pointer;
+
+    transition: background-color 0.3s, color 0.3s, outline 0.3s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-detalhes:hover {
+    background-color: rgb(255, 224, 224);
+    color: orangered;
+    outline: 1px solid orangered;
+}
